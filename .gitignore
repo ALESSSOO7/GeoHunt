@@ -1,0 +1,4 @@
+# Firebase client config (API keys, app IDs). Copy from
+# GeoHunt/GoogleService-Info.plist.example and fill in values from the
+# Firebase console.
+GeoHunt/GoogleService-Info.plist
